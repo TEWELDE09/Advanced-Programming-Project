@@ -1,0 +1,152 @@
+# ══════════════════════════════════════════════════════════════════════════════
+# Electric Billing System - Root .gitignore
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── Java Compiled Output ──────────────────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# ── Build Directories ─────────────────────────────────────────────────────────
+**/out/
+**/target/
+**/build/
+**/dist/
+**/bin/
+
+# ── Maven ─────────────────────────────────────────────────────────────────────
+**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ── IDE Files ─────────────────────────────────────────────────────────────────
+# Eclipse
+.classpath
+.project
+.settings/
+*.launch
+.metadata/
+.recommenders/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ── OS Generated Files ────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ── Logs & Temporary Files ────────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~.nib
+*.bak
+*.cache
+compile_out.txt
+compile_err.txt
+
+# ── Database & Configuration ──────────────────────────────────────────────────
+# Local database configuration (developers set their own)
+**/config/db.properties
+
+# Database files (if using embedded DB for testing)
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Application Data ──────────────────────────────────────────────────────────
+# User-uploaded profile pictures (local data)
+**/resources/profiles/*
+!**/resources/profiles/.gitkeep
+
+# Generated reports and exports
+**/exports/
+**/reports/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# ── Security & Credentials ────────────────────────────────────────────────────
+# Never commit sensitive data
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+secrets.properties
+credentials.json
+.env
+.env.local
+
+# ── Package Files ─────────────────────────────────────────────────────────────
+# Don't commit library JARs if using Maven/Gradle dependency management
+# Uncomment if you want to exclude all JARs:
+# *.jar
+
+# But keep specific library JARs if they're not in Maven Central
+# (Current project has JARs in lib/ folder - keeping them for now)
+
+# ── Test Coverage & Reports ───────────────────────────────────────────────────
+coverage/
+*.coverage
+.nyc_output/
+jacoco.exec
+*.exec
+
+# ── Backup Files ──────────────────────────────────────────────────────────────
+*.bak
+*.backup
+*.old
+*~
+
+# ── Node (if any frontend tools are added) ────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
